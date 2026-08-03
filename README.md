@@ -43,4 +43,4 @@ JavaLogExpress/
 
 ---
 
-Projeto desenvolvido para a disciplina de **Programação Orientada a Objetos**, com o objetivo de aplicar boas práticas de arquitetura de software, modelagem de classes e desenvolvimento de aplicações orientadas a objetos em Java.
+Projeto desenvolvido para a disciplina de **Desenvolvimento de Sistemas**, com o objetivo de aplicar boas práticas de arquitetura de software, modelagem de classes e desenvolvimento de aplicações orientadas a objetos em Java.
