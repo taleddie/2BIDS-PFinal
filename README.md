@@ -1,31 +1,31 @@
 # JavaLog Express 🚚
 
-O **JavaLog Express** é um sistema de gerenciamento de frota e simulação de fretes desenvolvido em **Java**, utilizando os princípios da **Programação Orientada a Objetos (POO)**. O projeto simula o sistema de uma empresa de logística, permitindo o cadastro de veículos, gerenciamento da frota e cálculo de fretes conforme as características de cada tipo de veículo.
+**JavaLog Express** is a fleet management and freight simulation system developed in **Java** using **Object-Oriented Programming (OOP)** principles. The project simulates a logistics company's management system, allowing users to register vehicles, manage the fleet, and calculate shipping costs based on each vehicle's characteristics.
 
-O desenvolvimento foi focado na aplicação de conceitos fundamentais de orientação a objetos, como **abstração, encapsulamento, herança e polimorfismo**, além da utilização de coleções dinâmicas para o gerenciamento dos dados e interação via console.
+The application emphasizes software architecture by applying **abstraction, encapsulation, inheritance, and polymorphism**, while also making use of dynamic collections and console-based interaction.
 
-## Funcionalidades
+## Features
 
-- Cadastro de vans e caminhões;
-- Armazenamento dinâmico da frota utilizando `ArrayList`;
-- Simulação automática do custo de frete para cada veículo;
-- Relatório completo da frota cadastrada;
-- Menu interativo em modo texto (console);
-- Validação de dados para garantir a integridade das informações.
+- Register vans and trucks;
+- Store fleet data dynamically using `ArrayList`;
+- Automatically simulate freight costs for each vehicle;
+- Display a complete fleet report;
+- Interactive console menu;
+- Data validation to ensure information integrity.
 
-## Conceitos aplicados
+## Concepts Applied
 
-- Programação Orientada a Objetos (POO);
-- Classes abstratas;
-- Herança;
-- Encapsulamento;
-- Polimorfismo (`@Override`);
-- Construtores;
-- Coleções (`ArrayList`);
-- Estruturas de repetição e decisão;
-- Entrada de dados com `Scanner`.
+- Object-Oriented Programming (OOP);
+- Abstract classes;
+- Inheritance;
+- Encapsulation;
+- Polymorphism (`@Override`);
+- Constructors;
+- Collections (`ArrayList`);
+- Control flow structures;
+- User input with `Scanner`.
 
-## Estrutura do projeto
+## Project Structure
 
 ```text
 JavaLogExpress/
@@ -35,12 +35,12 @@ JavaLogExpress/
 └── JavaLogExpressApp.java
 ```
 
-## Tecnologias utilizadas
+## Technologies Used
 
 - Java (JDK)
-- Programação Orientada a Objetos (POO)
-- Git e GitHub
+- Object-Oriented Programming (OOP)
+- Git & GitHub
 
 ---
 
-Projeto desenvolvido para a disciplina de **Desenvolvimento de Sistemas**, com o objetivo de aplicar boas práticas de arquitetura de software, modelagem de classes e desenvolvimento de aplicações orientadas a objetos em Java.
+Project developed for the **Systems Development** course, focusing on software architecture, class modeling, and the practical implementation of OOP concepts in Java.
